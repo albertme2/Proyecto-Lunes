@@ -3182,7 +3182,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e58a87878f189c148b64ea60be8a62e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  escenaJuego: Juego
+  escenaJuego: Game
   panelPrincipal: {fileID: 1009}
   panelCreditos: {fileID: 1063}
   panelPersonalizar: {fileID: 1082}

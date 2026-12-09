@@ -6,7 +6,7 @@ using UnityEngine.SceneManagement;
 public class MainMenu : MonoBehaviour
 {
     [Header("Escena que se carga al pulsar Jugar")]
-    [SerializeField] private string escenaJuego = "Juego";
+    [SerializeField] private string escenaJuego = "Game";
 
     [Header("Paneles del menú")]
     [SerializeField] private GameObject panelPrincipal;
