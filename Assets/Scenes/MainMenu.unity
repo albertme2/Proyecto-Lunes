@@ -1943,7 +1943,7 @@ MonoBehaviour:
   m_text: "CR\xC9DITOS"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: d7ac4e72529ae7d46a05e61dc83d5902, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: -7559344162718067582, guid: d7ac4e72529ae7d46a05e61dc83d5902, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -2080,7 +2080,7 @@ MonoBehaviour:
   m_text: "Albert Mart\xEDnez Escrib\xE0\nKael Die Rives\nDaniel de Gea Golev\nCa\xEDn Suc\xEDas Mart\xEDn\nSim\xF3 Mil\xE0 Albareda"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: d7ac4e72529ae7d46a05e61dc83d5902, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: -7559344162718067582, guid: d7ac4e72529ae7d46a05e61dc83d5902, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -2525,7 +2525,7 @@ MonoBehaviour:
   m_text: PERSONALIZAR
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: d7ac4e72529ae7d46a05e61dc83d5902, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: -7559344162718067582, guid: d7ac4e72529ae7d46a05e61dc83d5902, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -2662,7 +2662,7 @@ MonoBehaviour:
   m_text: "Pr\xF3ximamente: editor del personaje"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: d7ac4e72529ae7d46a05e61dc83d5902, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: -7559344162718067582, guid: d7ac4e72529ae7d46a05e61dc83d5902, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -3182,7 +3182,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e58a87878f189c148b64ea60be8a62e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  escenaJuego: Juego
+  escenaJuego: Game
   panelPrincipal: {fileID: 1009}
   panelCreditos: {fileID: 1063}
   panelPersonalizar: {fileID: 1082}
